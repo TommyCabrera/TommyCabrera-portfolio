@@ -720,9 +720,13 @@ footer .mono{font-size:10.5px}
 .sc-read:hover{color:var(--moss);border-color:var(--moss)}
 .sc-main{position:relative;border-left:1px solid var(--line);padding:56px 0 24px 36px;min-width:0}
 .sc-ind{position:absolute;left:-1px;top:0;height:0;width:2px;background:var(--ink);transition:top 420ms cubic-bezier(.22,.61,.36,1),height 420ms cubic-bezier(.22,.61,.36,1)}
-.sc-proj{padding-bottom:64px}
-.sc-proj + .sc-proj{border-top:1px solid var(--line);padding-top:56px}
-.sc-title{font-size:clamp(30px,3.2vw,42px);letter-spacing:-.035em;margin-bottom:24px}
+.sc-proj{position:relative;padding-bottom:96px}
+.sc-proj + .sc-proj{padding-top:72px}
+.sc-proj + .sc-proj::before{content:"";position:absolute;left:-36px;right:0;top:0;height:2px;background:var(--ink)}
+.sc-proj + .sc-proj::after{content:"";position:absolute;left:-36px;top:-5px;width:12px;height:12px;background:var(--accent);border:2px solid var(--ink)}
+.sc-num{display:flex;justify-content:space-between;gap:16px;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase;margin-bottom:14px}
+.sc-num span:first-child{color:var(--ink)}
+.sc-title{font-size:clamp(30px,3.2vw,42px);letter-spacing:-.035em;margin-bottom:26px}
 .sc-proj .frame{margin-bottom:14px}
 .sc-morebtn{display:block;width:100%;margin-top:4px;background:var(--cream);border:1px solid var(--line-2);padding:18px;font-family:var(--sans);font-size:16px;color:var(--ink);cursor:pointer;transition:background var(--t)}
 .sc-morebtn:hover{background:var(--pale)}

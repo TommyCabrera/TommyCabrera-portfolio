@@ -1646,8 +1646,9 @@ scList.innerHTML = CASES.map(function(c,i){
     '<button class="sc-read" type="button" data-case="'+c.slug+'">Read the full case study &nearr;</button></div></div>';
 }).join('');
 scMain.innerHTML = '<span class="sc-ind" id="scInd" aria-hidden="true"></span>' + CASES.map(function(c){
-  var ms = MOCKS[c.slug] || [], first = ms.slice(0,3), rest = ms.slice(3);
+  var ms = MOCKS[c.slug] || [], first = ms.slice(0,2), rest = ms.slice(2);
   return '<section class="sc-proj" id="sc-'+c.slug+'" data-slug="'+c.slug+'" aria-labelledby="sct-'+c.slug+'">'+
+    '<div class="sc-num"><span>'+String(CASES.indexOf(c)+1).padStart(2,'0')+' / '+String(CASES.length).padStart(2,'0')+'</span><span>'+c.cat+'</span></div>'+
     '<h2 class="sc-title" id="sct-'+c.slug+'">'+c.t+'</h2>'+ first.map(frame).join('')+
     (rest.length ? '<div class="sc-more" id="more-'+c.slug+'" hidden>'+rest.map(frame).join('')+'</div>'+
       '<button class="sc-morebtn" type="button" aria-expanded="false" aria-controls="more-'+c.slug+'" data-more="'+c.slug+'" data-n="'+rest.length+'">Show the other '+rest.length+' screen'+(rest.length>1?'s':'')+' &nbsp;+</button>' : '')+
