@@ -11,6 +11,9 @@ window.WORK_IMAGES = {
   'dr-paws': [
     // { file: '01-cover.png', caption: 'What this screen shows' },
   ],
+  'dr-paws-brand': [
+    // { file: '01-renders.png', caption: '3D product renders' },
+  ],
   'shift-ai': [
     // { file: '01-cover.png', caption: 'What this screen shows' },
   ],

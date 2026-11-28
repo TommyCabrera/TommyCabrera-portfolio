@@ -18,7 +18,7 @@ robots.txt              keeps search engines and AI crawlers out of /images/
 ## Adding Work screenshots
 
 1. Put the image files in the project's folder, e.g. `images/work/dr-paws/01-cover.png`.
-   Folders: `dr-paws`, `shift-ai`, `xo-ai-builder`, `apply-portal`, `xlearner`, `insultify`.
+   Folders: `dr-paws`, `dr-paws-brand`, `shift-ai`, `xo-ai-builder`, `apply-portal`, `xlearner`, `insultify`.
 2. Open `images/work/manifest.js` and list each file under that project, in display order:
    ```js
    'dr-paws': [

@@ -659,14 +659,14 @@ var CASES = [
   {
     slug:'dr-paws', t:'Dr. Paws Australia', cat:'E-commerce · Design system',
     tone:['#2A5347','#4E8471','#9DC3B2'],
-    blurb:'A design system, a 20-page storefront, packaging and campaigns for a premium pet supplement brand selling in Australia, Malaysia and beyond.',
-    m:'DESIGN SYSTEM · 20+ PAGES · PACKAGING',
-    d:'Built the design system, then the storefront on top of it — About Science, a clinical health-concerns hub, article templates, a referral programme and a quiz funnel. When three conflicting greens crept into the build, I put together a contrast-and-conversion case for a single system and got it approved. Beyond the site: packaging labels, 3D product renders, marketplace listings and campaign artwork.',
-    g:['Design system','Shopify Liquid','Packaging','Blender'],
-    meta:{Role:'Product designer + frontend, DoqPal', Year:'Nov 2025 — present', Platform:'Shopify, Liquid, HTML/CSS, Blender', Scope:'System, 20+ pages, packaging, campaigns'},
+    blurb:'A design system and a 20-page storefront for a premium pet supplement brand selling in Australia, Malaysia and beyond.',
+    m:'DESIGN SYSTEM · 20+ PAGES · SHOPIFY',
+    d:'Built the design system, then the storefront on top of it — About Science, a clinical health-concerns hub, article templates, a referral programme and a quiz funnel. When three conflicting greens crept into the build, I put together a contrast-and-conversion case for a single system and got it approved. Packaging and campaigns have their own case study.',
+    g:['Design system','E-commerce','UX','Figma'],
+    meta:{Role:'Product designer, DoqPal', Year:'Nov 2025 — present', Platform:'Figma, Shopify', Scope:'System, 20+ pages, funnel'},
     lede:'Dr. Paws sells clinically dosed supplements for dogs and cats — direct to consumer in Australia, and through marketplaces in Malaysia. I built the design system, then built most of the storefront on top of it.',
     steps:[
-      {tag:'OVERVIEW',head:'One product page that became the whole system',p:['A brief that arrived as one mobile product page and grew into the system behind every page on the site. Over a year it covered tokens and components, twenty-plus page builds, a quiz funnel, four growth programme pages, a B2B trade catalogue, packaging labels and campaign artwork.']},
+      {tag:'OVERVIEW',head:'One product page that became the whole system',p:['A brief that arrived as one mobile product page and grew into the system behind every page on the site. Over a year it covered tokens and components, twenty-plus page builds, a quiz funnel, four growth programme pages and a B2B trade catalogue.']},
       {tag:'THE PROBLEM',head:'Three greens, none of them decided',p:['The store already existed, and that was the problem. Products, clinical claims and traffic were all in place, but every page had been designed one at a time, so nothing was reusable and nothing quite matched.','The clearest symptom: three different greens were live simultaneously. One on headlines, a second across section backgrounds, a third on every Add to Cart button. Nobody had decided that; it had simply accumulated.']},
       {tag:'RESEARCH',head:'Where the money actually comes from',figs:[{k:'board',c:'Channel and competitor audit'}],list:[
         'Order-source split across channels — roughly 71% Shopee, 24% TikTok Shop, 5% website',
@@ -690,13 +690,46 @@ var CASES = [
         'About Us, About Science, blog index and article templates, account dashboard, 404',
         'Referral programme page — give $15 / get $15, link in two clicks',
         'A multi-file funnel for Gut Glow Pro: quiz, offer page, advertorial',
-        'B2B veterinary trade catalogue for Malaysian clinics',
-        'Packaging labels drawn to print spec, including a new gel-tube line',
-        '3D product renders in Blender for product pages and Shopee and TikTok Shop listings',
-        'Campaign posters in feed and story formats, an ads brand kit, and an expo booth and brochure'
+        'B2B veterinary trade catalogue for Malaysian clinics'
       ]},
       {tag:'BUILD',head:'Shipped as code, not as a file',p:['Most of this shipped as code I wrote: HTML and CSS pages against the token set, Shopify Liquid for the storefront, and Figma console scripts to generate components programmatically when a whole scheme needed rebuilding.','Localisation was handled properly rather than by find-and-replace — currency, phone formats, marketplace references and an optional ABN field on the agent application form.']},
       {tag:'OUTCOME',head:'A guide the team builds against',p:['A published brand guide the team now builds against, and a storefront where new pages assemble from existing parts instead of starting over.','The colour and button changes needed defending to the people who had approved the earlier version. Framing each one as a measurable problem — a contrast ratio, a conversion path — is why they held.']}
+    ]
+  },
+
+  {
+    slug:'dr-paws-brand', t:'Dr. Paws Brand & Packaging', cat:'Branding · Packaging · Print',
+    tone:['#24544A','#387060','#70B0A0'],
+    blurb:'Labels, a new gel tube, 3D product renders, campaign posters, an expo booth and an ads brand kit for a range of 30+ pet supplements.',
+    m:'PACKAGING · 3D RENDERS · CAMPAIGNS',
+    d:'The off-screen side of Dr. Paws: packaging redesigned to print spec across chews, powders and a new gel tube, Blender renders for every product page and marketplace listing, and campaign, expo and ads design that all read as one brand.',
+    g:['Packaging','Brand identity','Blender','Print'],
+    meta:{Role:'Brand &amp; packaging designer, DoqPal', Year:'Nov 2025 — present', Platform:'Figma, Illustrator, Blender, Canva', Scope:'Packaging, renders, campaigns, print'},
+    lede:'Dr. Paws makes clinically dosed supplements for dogs and cats: around ten dog chews, ten cat chews, drops, powders, salmon oil and grooming liquids. Every one needs a label, a render and a listing that clearly belongs to the same family.',
+    steps:[
+      {tag:'OVERVIEW',head:'One brand across 30+ products',p:['Alongside the website, I design how Dr. Paws looks everywhere else: labels and tubs, product renders, marketplace listing images, campaign posters, an expo booth and the brand kit the marketing team works from.']},
+      {tag:'THE PROBLEM',head:'A range that grew faster than its packaging',p:['New formats kept arriving — cat chews, powders, gel tubes, a freeze-dried line — each with its own label size and print spec. Older label files no longer matched the new sizes, and colour drifted between the jar, the listing image and the ad.']},
+      {tag:'DEFINE',head:'The print spec is the brief',list:[
+        '90g cat chews: wrap label 25 × 4.5 cm, top label 6.3 × 6.3 cm',
+        '180g and 200g: wrap label 24.5 × 5.2 cm, the same top label',
+        '120g gel tube: a flat template of 113 × 165.1 mm',
+        'One colour per product benefit, so a shelf of tubs reads at a glance',
+        'Campaign art themed on the product itself, not just the brand guide'
+      ]},
+      {tag:'PACKAGING',head:'Labels, a tube and a lineup in 3D',figs:[{k:'img',i:1},{k:'img',i:2}],list:[
+        'Cat chew labels redesigned in Figma to the new sizes — 8-in-1 Multivitamin in orange, Hair Ball Relief in blue',
+        'A new Hair Ball Relief gel tube: vertical type on the front face, a horizontal information panel on the back',
+        '3D tub renders in Blender for Shopify product pages, re-rendered whenever a label changes',
+        'Shopee and TikTok Shop listing image sets, ten images per product'
+      ]},
+      {tag:'CAMPAIGNS',head:'From live shopping to Merdeka',figs:[{k:'img',i:3}],list:[
+        'A live-shopping campaign for the Itch Be Gone bundle on Shopee and TikTok — feed, story and teaser formats, coloured from the Gut Glow jar',
+        'The Merdeka cat chew launch, with an introductory price on the 200g chews',
+        'A product catalogue for veterinary clinics in Malaysia'
+      ]},
+      {tag:'EVENTS',head:'Two walls that tell one story',figs:[{k:'img',i:4}],p:['An expo booth on a corner shell scheme: two designed walls, three vertical banners each, kept cohesive so the booth reads as one piece from across the hall. An A5 brochure went with it for visitors to take away.']},
+      {tag:'SYSTEM',head:'A kit the team can use without me',figs:[{k:'img',i:5}],p:['A brand kit for ads and marketing, set up in Canva so the marketing team can make on-brand ads themselves: a serif headline face, Poppins for body, and deep pine with warm ivory as the core pair.','The web brand guide was revised alongside it, settling on one teal system with terracotta held back as the accent.']},
+      {tag:'OUTCOME',head:'New products slot straight in',p:['A range where a new product joins an existing system rather than starting from scratch: the label size comes from the spec sheet, the colour from its benefit, the render from the same Blender scene, and the campaign art from the jar.']}
     ]
   },
 
@@ -1149,6 +1182,117 @@ function dpLabels(){
   '</div>';
 }
 
+/* ---------------- Dr. Paws: brand & packaging ---------------- */
+function shadowEl(w){ return '<div style="width:'+w+'px;height:16px;margin:-8px auto 0;border-radius:50%;background:radial-gradient(closest-side,rgba(59,42,26,.28),transparent)"></div>'; }
+function dpRenders(){
+  var line = [
+    [118,146,'#B9772B','#D98A2B','8-IN-1','Cat chews',14],
+    [150,190,'#24544A','#387060','GUT GLOW','Dog chews',20],
+    [176,150,'#7A4E33','#A06A47','ALLERGY','Powder 300g',17],
+    [150,190,'#2F5E7A','#3E8FB0','HIP &amp; JOINT','Dog chews',18],
+    [118,146,'#2F7A84','#3E9AA6','HAIR BALL','Cat chews',14]
+  ];
+  return '<div style="height:100%;background:radial-gradient(900px 520px at 50% 40%,#F8F2E8,#E2D4BE);position:relative">'+
+    '<div style="position:absolute;left:52px;top:42px"><div class="dp-k" style="margin:0">3D PRODUCT RENDERS · BLENDER</div><div class="lora" style="font-size:30px;font-weight:600;color:#1C150D;margin-top:6px">One scene, every tub in the range</div></div>'+
+    '<div style="position:absolute;left:0;right:0;bottom:120px;display:flex;justify-content:center;align-items:flex-end;gap:38px">'+
+      line.map(function(j){ return '<div>'+jar(j[0],j[1],j[2],j[3],j[4],j[5],j[6])+shadowEl(j[0]+30)+'</div>'; }).join('')+
+    '</div>'+
+    '<div style="position:absolute;left:52px;right:52px;bottom:44px;display:flex;justify-content:space-between;font-size:12.5px;color:#8A7A66"><span>Dog chews 360g · Cat chews 180g · Powders 300g</span><span>Used on Shopify carousels and marketplace listings</span></div>'+
+  '</div>';
+}
+function dpTube(){
+  var dim = 'font-family:\'JetBrains Mono\',monospace;font-size:11px;color:#8A7A66';
+  return '<div style="height:100%;background:#EFE7DA;padding:40px 56px;position:relative">'+
+    '<div class="dp-k" style="margin:0">HAIR BALL RELIEF · 120G GEL TUBE</div><div class="lora" style="font-size:28px;font-weight:600;color:#1C150D;margin:6px 0 22px">Flat artwork to print spec</div>'+
+    '<div style="display:flex;gap:70px;align-items:flex-start">'+
+      '<div style="position:relative;padding:0 0 26px 30px">'+
+        '<div style="position:absolute;left:30px;right:0;bottom:4px;text-align:center;'+dim+'">113 mm</div>'+
+        '<div style="position:absolute;left:0;top:0;bottom:26px;display:flex;align-items:center;'+dim+';writing-mode:vertical-rl;transform:rotate(180deg)">165.1 mm</div>'+
+        '<div style="width:400px;height:560px;display:grid;grid-template-columns:1fr 1fr;box-shadow:0 14px 34px rgba(60,40,20,.14)">'+
+          '<div style="background:#93D3EC;position:relative;overflow:hidden">'+
+            '<div style="position:absolute;left:0;right:0;top:0;height:46px;background:repeating-linear-gradient(90deg,#7FC3DC 0 4px,#93D3EC 4px 8px)"></div>'+
+            '<div style="position:absolute;left:18px;top:64px;font-family:Lora,serif;font-weight:700;font-size:15px;color:#1E3A4A">Dr. Paws</div>'+
+            '<div style="position:absolute;left:30px;bottom:44px;writing-mode:vertical-rl;transform:rotate(180deg);font-family:Lora,serif;font-weight:700;font-size:54px;line-height:.95;color:#1E3A4A">Hair Ball<br>Relief</div>'+
+            '<div style="position:absolute;right:14px;top:66px;font-size:11px;color:#1E3A4A;text-align:right;line-height:1.4">Gel supplement<br>for cats · 120g</div>'+
+          '</div>'+
+          '<div style="background:#F7FBFD;position:relative;padding:62px 18px 20px;font-size:10px;color:#1E3A4A">'+
+            '<div style="position:absolute;left:0;right:0;top:0;height:46px;background:repeating-linear-gradient(90deg,#E3EEF3 0 4px,#F7FBFD 4px 8px)"></div>'+
+            '<b style="font-size:10.5px;letter-spacing:.1em">DIRECTIONS</b>'+[88,72,80].map(function(w){return '<div style="height:5px;width:'+w+'%;background:#1E3A4A;opacity:.18;border-radius:3px;margin:7px 0"></div>';}).join('')+
+            '<b style="font-size:10.5px;letter-spacing:.1em;display:block;margin-top:16px">INGREDIENTS</b>'+[92,84,90,66,78,58].map(function(w){return '<div style="height:5px;width:'+w+'%;background:#1E3A4A;opacity:.18;border-radius:3px;margin:7px 0"></div>';}).join('')+
+            '<div style="position:absolute;left:18px;bottom:22px;display:flex;gap:2px;height:40px">'+[2,1,3,1,2,2,1,3,1,1,2,1,3,2,1,2,1,2].map(function(w){return '<i style="display:block;width:'+w+'px;background:#1E3A4A"></i><i style="display:block;width:2px"></i>';}).join('')+'</div>'+
+          '</div>'+
+        '</div>'+
+      '</div>'+
+      '<div style="padding-top:20px;text-align:center">'+
+        '<div style="width:96px;height:22px;margin:0 auto;background:repeating-linear-gradient(90deg,#B8DDEB 0 4px,#93D3EC 4px 8px);clip-path:polygon(0 0,100% 0,88% 100%,12% 100%)"></div>'+
+        '<div style="width:84px;height:400px;margin:0 auto;border-radius:6px 6px 26px 26px;background:linear-gradient(90deg,#6FB8D2,#A9DDF0 35%,#93D3EC 60%,#5FA6C0);position:relative">'+
+          '<div style="position:absolute;left:0;right:0;bottom:60px;writing-mode:vertical-rl;transform:rotate(180deg);font-family:Lora,serif;font-weight:700;font-size:30px;color:#1E3A4A;display:flex;align-items:center;justify-content:center;width:100%">Hair Ball Relief</div></div>'+
+        '<div style="width:52px;height:38px;margin:-4px auto 0;border-radius:4px 4px 10px 10px;background:linear-gradient(90deg,#DADADA,#FFFFFF 40%,#D2D2D2)"></div>'+
+        shadowEl(110)+
+        '<div style="'+dim+';margin-top:16px">Vertical type on the front,<br>info panel on the back</div>'+
+      '</div>'+
+    '</div></div>';
+}
+function dpCampaign(){
+  var mini = function(jc,lc,n){ return jar(66,80,jc,lc,n,'',9); };
+  return '<div style="height:100%;background:#E7DFD2;display:flex;align-items:center;justify-content:center;gap:44px">'+
+    '<div style="width:540px;height:540px;background:linear-gradient(160deg,#2C6153,#24544A 55%,#1B4038);color:#F5F0E8;padding:40px;position:relative;box-shadow:0 20px 50px rgba(30,50,40,.25)">'+
+      '<span style="display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:#C8572A;font-size:12px;font-weight:700;letter-spacing:.08em"><i style="width:8px;height:8px;border-radius:50%;background:#fff;display:block"></i>LIVE · SAT 1 AUG · 4PM</span>'+
+      '<div class="lora" style="font-size:64px;font-weight:700;line-height:1;margin:26px 0 12px">Itch Be<br>Gone</div>'+
+      '<div style="font-size:15px;color:#C6D9D6;max-width:330px;line-height:1.5">The bundle: 8-in-1 Multivitamin, Allergy &amp; Immunity and Gut Glow</div>'+
+      '<div style="position:absolute;right:40px;bottom:96px;display:flex;gap:12px;align-items:flex-end">'+mini('#B9772B','#D98A2B','8-IN-1')+mini('#7A4E33','#A06A47','ALLERGY')+mini('#24544A','#70B0A0','GUT GLOW')+'</div>'+
+      '<div style="position:absolute;left:40px;right:40px;bottom:34px;display:flex;justify-content:space-between;font-size:12.5px;color:#C6D9D6;border-top:1px solid rgba(198,217,214,.3);padding-top:14px"><span>Free hygiene spray with every order</span><span>Shopee Live · TikTok</span></div>'+
+    '</div>'+
+    '<div style="width:300px;height:534px;background:#F8EFD5;padding:30px 26px;position:relative;box-shadow:0 20px 50px rgba(60,40,20,.2);text-align:center">'+
+      '<div style="font-size:11px;letter-spacing:.16em;font-weight:700;color:#24544A">MERDEKA LAUNCH</div>'+
+      '<div class="lora" style="font-size:130px;font-weight:700;line-height:1;color:#C8572A;margin-top:24px">69</div>'+
+      '<div style="font-size:13px;color:#5A4A3A;margin-top:-4px">introductory price</div>'+
+      '<div class="lora" style="font-size:26px;font-weight:600;color:#1C150D;margin:18px 0 6px;line-height:1.15">New cat chews,<br>200g</div>'+
+      '<div style="display:flex;justify-content:center;gap:12px;margin-top:22px;align-items:flex-end">'+mini('#B9772B','#D98A2B','8-IN-1')+mini('#2F7A84','#3E9AA6','HAIR BALL')+'</div>'+
+      '<div style="position:absolute;left:26px;right:26px;bottom:26px;padding:10px;border-radius:999px;background:#24544A;color:#F8EFD5;font-size:12px;font-weight:600">24 – 31 August</div>'+
+    '</div>'+
+  '</div>';
+}
+function dpBooth(){
+  function banner(bg, inner){ return '<div style="width:96px;height:300px;background:'+bg+';display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:18px 8px;text-align:center">'+inner+'</div>'; }
+  var logo = function(c){ return '<div style="font-family:Lora,serif;font-weight:700;font-size:15px;color:'+c+';display:flex;align-items:center;gap:5px"><i style="width:12px;height:12px;border-radius:50%;background:'+c+';display:block"></i>Dr. Paws</div>'; };
+  var b1 = banner('#24544A', logo('#F5F0E8')+'<div class="lora" style="color:#F5F0E8;font-size:15px;font-weight:700;line-height:1.15">Clinically dosed, not marketed.</div><div style="font-size:9px;color:#C6D9D6">doctor-paws.com</div>');
+  var b2 = banner('#F5F0E8', '<div style="font-size:9px;letter-spacing:.12em;color:#3A826B;font-weight:700">BEST SELLER</div>'+jar(70,86,'#24544A','#387060','GUT GLOW','',9)+'<div class="lora" style="font-size:15px;font-weight:700;color:#1C150D">Gut Glow</div>');
+  var b3 = banner('#C8572A', '<div style="font-size:9px;letter-spacing:.12em;color:#fff;font-weight:700">VET REVIEWED</div><div style="color:#fff;font-size:12px;line-height:1.6">Lab tested<br>60-day guarantee<br>Dogs &amp; cats</div><div style="font-size:9px;color:#fff">Scan to shop</div>');
+  return '<div style="height:100%;background:linear-gradient(#F4F1EA 62%,#E2DCD0 62%);position:relative">'+
+    '<div style="position:absolute;left:56px;top:40px"><div class="dp-k" style="margin:0">EXPO BOOTH · CORNER SHELL SCHEME</div><div class="lora" style="font-size:28px;font-weight:600;color:#1C150D;margin-top:6px">Two walls, six banners, one story</div></div>'+
+    '<div style="position:absolute;left:0;right:0;top:170px;display:flex;justify-content:center;perspective:1100px">'+
+      '<div style="transform:rotateY(28deg);transform-origin:right center;background:#FBF8F2;border:6px solid #C9CCD0;border-top-width:34px;padding:18px 20px;display:flex;gap:14px;position:relative">'+
+        '<span style="position:absolute;top:-28px;left:14px;font-family:Lora,serif;font-weight:700;font-size:15px;color:#3B2A1A">Dr. Paws</span>'+b1+b2+b3+'</div>'+
+      '<div style="transform:rotateY(-28deg);transform-origin:left center;background:#F7F2EA;border:6px solid #C9CCD0;border-top-width:34px;border-left-width:0;padding:18px 20px;display:flex;gap:14px">'+b3+b2+b1+'</div>'+
+    '</div>'+
+    '<div style="position:absolute;left:470px;top:560px;width:260px;height:110px;background:#24544A;border-radius:4px;display:flex;align-items:center;justify-content:center;box-shadow:0 18px 30px rgba(30,50,40,.25)">'+logo('#F5F0E8')+'</div>'+
+  '</div>';
+}
+function dpKit(){
+  var serif = "font-family:Recoleta,Fraunces,Lora,Georgia,serif";
+  var ad = function(w,h,dark,txt){ return '<div style="width:'+w+'px;height:'+h+'px;background:'+(dark?'#062D27':'#F8EFD5')+';border:1px solid #D9CFB6;padding:14px;position:relative;color:'+(dark?'#F8EFD5':'#062D27')+'">'+
+    '<div style="'+serif+';font-weight:700;font-size:'+(h>200?22:17)+'px;line-height:1.1">'+txt+'</div><div style="position:absolute;right:12px;bottom:12px">'+jar(42,52,'#24544A','#387060','GG','',6)+'</div>'+
+    '<span style="position:absolute;left:14px;bottom:14px;font-family:Poppins,sans-serif;font-size:10px;padding:5px 10px;border-radius:999px;background:'+(dark?'#F8EFD5':'#062D27')+';color:'+(dark?'#062D27':'#F8EFD5')+'">Shop now</span></div>'; };
+  return '<div style="height:100%;background:#F8EFD5;padding:40px 52px;font-family:Poppins,sans-serif;color:#062D27">'+
+    '<div style="display:flex;justify-content:space-between;align-items:flex-end;border-bottom:1px solid #D9CFB6;padding-bottom:18px">'+
+      '<div><div style="'+serif+';font-size:36px;font-weight:700;line-height:1.05">Ads &amp; marketing brand kit</div><div style="font-size:13px;opacity:.7;margin-top:4px">Set up in Canva so the marketing team can make on-brand ads themselves</div></div>'+
+      '<div style="'+serif+';font-weight:700;font-size:22px;display:flex;align-items:center;gap:8px"><i style="width:20px;height:20px;border-radius:50%;background:#062D27;display:block"></i>Dr. Paws</div></div>'+
+    '<div style="display:grid;grid-template-columns:1fr 1fr 1.4fr;gap:36px;margin-top:26px">'+
+      '<div><div style="font-size:11px;letter-spacing:.14em;font-weight:600;opacity:.6;margin-bottom:12px">COLOUR</div>'+
+        '<div style="height:120px;background:#062D27;border-radius:14px;padding:14px;color:#F8EFD5;display:flex;align-items:flex-end;font-size:12px">Deep pine · #062D27</div>'+
+        '<div style="height:120px;background:#F8EFD5;border:1px solid #D9CFB6;border-radius:14px;padding:14px;margin-top:12px;display:flex;align-items:flex-end;font-size:12px">Warm ivory · #F8EFD5</div></div>'+
+      '<div><div style="font-size:11px;letter-spacing:.14em;font-weight:600;opacity:.6;margin-bottom:12px">TYPE</div>'+
+        '<div style="'+serif+';font-size:52px;font-weight:700;line-height:1">Aa</div><div style="font-size:12px;opacity:.7;margin:4px 0 20px">Recoleta · headlines</div>'+
+        '<div style="font-size:40px;font-weight:500;line-height:1">Aa</div><div style="font-size:12px;opacity:.7;margin-top:4px">Poppins · body</div>'+
+        '<div style="font-size:11px;letter-spacing:.14em;font-weight:600;opacity:.6;margin:24px 0 10px">LOGO</div>'+
+        '<div style="display:flex;gap:10px"><div style="flex:1;height:56px;background:#062D27;border-radius:10px;display:flex;align-items:center;justify-content:center;color:#F8EFD5;'+serif+';font-weight:700">Dr. Paws</div><div style="flex:1;height:56px;border:1px solid #D9CFB6;border-radius:10px;display:flex;align-items:center;justify-content:center;'+serif+';font-weight:700">Dr. Paws</div></div></div>'+
+      '<div><div style="font-size:11px;letter-spacing:.14em;font-weight:600;opacity:.6;margin-bottom:12px">AD TEMPLATES</div>'+
+        '<div style="display:flex;gap:12px;align-items:flex-start">'+ad(230,230,true,'Happy gut,<br>happy dog.')+ad(130,230,false,'Proof over<br>promises.')+'</div>'+
+        '<div style="margin-top:12px">'+ad(372,110,false,'They keep coming back.')+'</div></div>'+
+    '</div></div>';
+}
+
 /* ---------------- Shift AI ---------------- */
 function shSide(on){
   var items=['Übersicht','Aufgaben','Zeiterfassung','Dienstplan','Mitarbeitende','Einstellungen'];
@@ -1245,9 +1389,16 @@ var MOCKS = {
   'dr-paws':[
     {c:'Gut Glow product page', cls:'dp', f:dpPDP},
     {c:'Quiz funnel — intro, question, plan', cls:'dp', f:dpQuiz},
-    {c:'Brand guide v1.1 — teal system, two button tiers', cls:'dp', f:dpGuide},
-    {c:'Referral programme — give $15, get $15', cls:'dp', f:dpReferral},
-    {c:'Cat chew packaging labels to print spec', cls:'dp', f:dpLabels}
+    {c:'Referral programme — give $15, get $15', cls:'dp', f:dpReferral}
+  ],
+  'dr-paws-brand':[
+    {c:'3D product renders — one Blender scene for the whole range', cls:'dp', f:dpRenders},
+    {c:'Cat chew labels redesigned to the new print sizes', cls:'dp', f:dpLabels},
+    {c:'Hair Ball Relief gel tube — flat artwork and tube', cls:'dp', f:dpTube},
+    {c:'Campaign posters — live shopping and the Merdeka launch', cls:'dp', f:dpCampaign},
+    {c:'Expo booth — corner shell scheme, two walls of banners', cls:'dp', f:dpBooth},
+    {c:'Ads and marketing brand kit', cls:'dp', f:dpKit},
+    {c:'Web brand guide v1.1 — one teal system, two button tiers', cls:'dp', f:dpGuide}
   ],
   'shift-ai':[
     {c:'Task detail modal on the Kanban board', cls:'sh', f:shTask},
@@ -1486,7 +1637,7 @@ grid.querySelectorAll('.workrow').forEach(function(row){
 grid.addEventListener('mouseleave', hideCard);
 
 /* --- desktop showcase --- */
-var BADGE = {'apply-portal':'XTENDOPS','xlearner':'XTENDOPS','dr-paws':'DOQPAL','shift-ai':'DOQPAL','xo-ai-builder':'XTENDOPS','insultify':'HACKATHON'};
+var BADGE = {'dr-paws-brand':'DOQPAL','apply-portal':'XTENDOPS','xlearner':'XTENDOPS','dr-paws':'DOQPAL','shift-ai':'DOQPAL','xo-ai-builder':'XTENDOPS','insultify':'HACKATHON'};
 var scList = document.getElementById('scList'), scMain = document.getElementById('scMain');
 scList.innerHTML = CASES.map(function(c,i){
   return '<div class="sc-item'+(i===0?' on':'')+'" data-slug="'+c.slug+'">'+
