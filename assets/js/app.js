@@ -433,7 +433,7 @@ function boardProduct(){
   '</div>'+
   '<div class="platgrid">'+
     '<div class="plat"><div class="k">CASE</div><h4>Healthcare HR, in German</h4><p>Users are nurses mid-shift. Large type, plain language, 44px targets, and a violation-alert hierarchy that surfaces severity instead of hiding it.</p></div>'+
-    '<div class="plat"><div class="k">CASE</div><h4>AI agent builder, internal</h4><p>Raw JSON and five overlapping save buttons replaced by a visual flow, a contextual step editor and simulate-before-publish. Six weeks, no backend changes.</p></div>'+
+    '<div class="plat"><div class="k">CASE</div><h4>AI agent builder, internal</h4><p>Raw JSON and five overlapping save buttons replaced by a visual flow, a contextual step editor and simulate-before-publish. A six-week sprint, designed alongside the developers.</p></div>'+
     '<div class="plat"><div class="k">CASE</div><h4>Supplement commerce, AU, MY + global</h4><p>Design system, 20+ pages, quiz funnel, referral programme, packaging and 3D renders. Localised down to currency, phone format and consumer law.</p></div>'+
   '</div>';
 }
@@ -778,14 +778,14 @@ var CASES = [
     slug:'xo-ai-builder', t:'XO AI Builder', cat:'AI platform · Internal tool',
     tone:['#2B3F38','#557A6C','#AFCFC0'],
     blurb:'A visual drag-and-drop builder that let non-technical teams create AI agents without touching JSON.',
-    m:'AI AGENT BUILDER · 6 WEEKS',
+    m:'AI AGENT BUILDER · 6-WEEK SPRINT',
     d:'Redesigned a dev-centric SmartAgent interface into a visual flow builder for non-technical users. Replaced raw JSON editing and five overlapping save buttons with a contextual step editor, auto-save with publish, and inline simulation — all built on existing infrastructure and the XO Design System.',
     g:['Interaction design','UX research','Design system','Figma'],
-    meta:{Role:'Product design, UX research, UI, interaction', Year:'6 weeks · XtendOps', Platform:'Figma, FigJam, ChatGPT, Claude', Scope:'Internal tool redesign'},
-    lede:'In six weeks I redesigned our internal SmartAgent interface into a visual drag-and-drop tool built for non-technical users. The goal was to let internal teams — and soon, customers — build AI-powered agents without touching a line of code.',
+    meta:{Role:'Product design, UX research, UI, interaction', Year:'6-week sprint · XtendOps', Platform:'Figma, FigJam, ChatGPT, Claude', Scope:'Internal tool, designed alongside dev'},
+    lede:'In a six-week sprint, working inline with the developers, I redesigned our internal SmartAgent interface into a visual drag-and-drop tool built for non-technical users. The goal was to let internal teams — and soon, customers — build AI-powered agents without touching a line of code.',
     steps:[
-      {tag:'OVERVIEW', head:'Six weeks to make agent-building visual',
-       p:['XO SmartAgents already worked. The problem was that only the people who built them could build them.','My brief was to turn a developer-facing configuration screen into something an operations lead or a support manager could open and use, without changing the infrastructure underneath it.']},
+      {tag:'OVERVIEW', head:'A six-week sprint, inline with the developers',
+       p:['XO SmartAgents already worked. The problem was that only the people who built them could build them.','My brief was to turn a developer-facing configuration screen into something an operations lead or a support manager could open and use, without changing the infrastructure underneath it.','It ran as a six-week sprint alongside the developers. Instead of one big handoff at the end, each section and function was designed, then handed straight to the developers to build while I moved on to the next.']},
 
       {tag:'THE PROBLEM', head:'A tool that asked you to edit JSON',
        p:['The existing interface was built by developers for developers, and every barrier in it was a barrier to the people the product now needed to reach.'],
@@ -802,11 +802,11 @@ var CASES = [
          'Which parts of the JSON structure map to concepts a non-technical user already has',
          'What developers relied on and would not give up',
          'Where people got stuck, and what they did instead of asking for help',
-         'The limits of the existing infrastructure, so the design stayed buildable in six weeks'
+         'The limits of the existing infrastructure, so every section stayed buildable inside the sprint'
        ]},
 
       {tag:'DEFINE', head:'Design for the person who cannot read the JSON',
-       p:['The target user became someone who understands the process they want to automate but has never opened a code editor. That single decision resolved most later arguments.','It also set a hard constraint: the redesign had to sit entirely on top of existing infrastructure and the existing design system. No backend changes, no new component library, six weeks.']},
+       p:['The target user became someone who understands the process they want to automate but has never opened a code editor. That single decision resolved most later arguments.','It also set a hard constraint: the redesign had to sit entirely on top of existing infrastructure and the existing design system. No backend changes, no new component library, one six-week sprint.']},
 
       {tag:'IDEATE', head:'Logic as something you can see',
        figs:[{k:'img',i:3}],
@@ -817,7 +817,7 @@ var CASES = [
        p:['Agent logic became a drag-and-drop flow of nodes on a canvas. Each node is a step; the connections between them are the logic that used to live in nested JSON.','The contextual step editor is the key move. Selecting a node shows only the fields that node needs, so the interface never presents the full configuration surface at once — which is exactly what made the original unusable.']},
 
       {tag:'SYSTEM', head:'Modular components, built for scale',
-       p:['Everything was built from the XO Design System as modular components, because this was never going to be the last surface. Working within the existing system rather than around it is what made six weeks possible, and what let the patterns carry into later products.']},
+       p:['Everything was built from the XO Design System as modular components, because this was never going to be the last surface. Working within the existing system rather than around it is what made a six-week sprint possible, and what let the patterns carry into later products.']},
 
       {tag:'DESIGN', head:'Four changes that made it usable',
        figs:[{k:'img',i:2}],
@@ -829,11 +829,11 @@ var CASES = [
        ],
        pAfter:['Auto-save with a separate publish is what replaced the five buttons. Once saving is continuous and automatic, the only decision left is whether this is ready for other people — which is one button, not five.']},
 
-      {tag:'BUILD', head:'Working out what the logic really means',
-       p:['This ran as close collaboration with developers throughout. Turning complex technical logic into simple UI patterns is not a translation exercise you can do from a spec — it requires asking, repeatedly, what a given field actually does and whether the user needs to know.','Every simplification had to be checked against the system it was hiding. A pattern that makes something easy while quietly making it wrong is worse than the JSON.']},
+      {tag:'BUILD', head:'Design a section, hand it over, move on',
+       p:['The sprint ran section by section. Each part — the canvas, the step editor, saving and publishing, simulation — was designed, handed to the developers and built while I designed the next. Questions came back while the work was still fresh, so the design never drifted away from the system underneath it.','That loop is what made the simplification safe. Turning complex technical logic into simple UI patterns meant asking, again and again, what a field actually does and whether the user needs to know. A pattern that makes something easy while quietly making it wrong is worse than the JSON.']},
 
       {tag:'OUTCOME', head:'A technical product anyone can use',
-       p:['A visual flow builder that made SmartAgent creation intuitive, fast and testable — shipped on existing infrastructure in six weeks, and designed to extend from internal teams to customers.','This project taught me how to dive into a deeply technical product, extract what matters, and make it usable by anyone. It is the clearest example of the part of the job I find most interesting: the difficulty was never visual, it was understanding the system well enough to know what could safely be taken away.']}
+       p:['A visual flow builder that made SmartAgent creation intuitive, fast and testable — designed and handed over section by section within a six-week sprint, on existing infrastructure, and built to extend from internal teams to customers.','This project taught me how to dive into a deeply technical product, extract what matters, and make it usable by anyone. It is the clearest example of the part of the job I find most interesting: the difficulty was never visual, it was understanding the system well enough to know what could safely be taken away.']}
     ]
   },
 
@@ -898,19 +898,20 @@ var CASES = [
     slug:'insultify', t:'Insultify', cat:'AI app · Hackathon',
     tone:['#26483C','#4F8A6B','#A6D3B4'],
     blurb:'Craft the perfect burn — an AI insult generator where the tone you pick is the whole joke.',
-    m:'HACKATHON · AI PRODUCT · 2022',
-    d:'A playful AI insult generator built for a hackathon. Users pick a register — Shakespearean, medieval, Bridgerton, corporate, modern social slang — and get a comeback written in it. I did the product design, the UX research and the prompt design and engineering.',
+    m:'HACKATHON · 3 DAYS · 2022',
+    d:'A playful AI insult generator built in three days for a hackathon. Users pick a register — Shakespearean, medieval, Bridgerton, corporate, modern social slang — and get a comeback written in it. I did the product design, the UX research and the prompt design and engineering.',
     g:['Prompt design','UX research','Figma','Prototyping'],
-    meta:{Role:'Product design, UX research, prompt design + engineering, prototyping', Year:'2022 · 3 months', Platform:'Figma, FigJam, XO AI-Builder, ChatGPT, Logo.com', Scope:'Concept to working prototype'},
-    lede:'A playful AI-powered insult generator, designed and built for a hackathon. It brings humour and wit into everyday interactions by letting people choose exactly how their comeback should sound.',
+    meta:{Role:'Product design, UX research, prompt design + engineering, prototyping', Year:'2022 · 3-day hackathon', Platform:'Figma, FigJam, XO AI-Builder, ChatGPT, Logo.com', Scope:'Concept to working prototype'},
+    lede:'A playful AI-powered insult generator, designed and built in three days for a hackathon. It brings humour and wit into everyday interactions by letting people choose exactly how their comeback should sound.',
     steps:[
       {tag:'OVERVIEW', head:'Craft the perfect burn',
-       p:['Insultify generates custom insults across a range of linguistic styles, from Shakespearean elegance to modern-day social media slang. Built over three months for a hackathon, with me covering product design, UX research, prompt design, prompt engineering and prototyping.']},
+       p:['Insultify generates custom insults across a range of linguistic styles, from Shakespearean elegance to modern-day social media slang. Built in three days for a hackathon, with me covering product design, UX research, prompt design, prompt engineering and prototyping.']},
 
       {tag:'THE PROBLEM', head:'Random is not the same as funny',
        p:['Insult generators already existed, and they all did the same thing: produce a random line and hand it over. Random output is a novelty you use twice.','A comeback lands because of register. The same jab is funny as a medieval curse and flat as a corporate email, and the person using it already knows which one they want. Existing tools never asked.']},
 
       {tag:'RESEARCH', head:'What makes a comeback land',
+       p:['With three days on the clock, research meant a handful of sharp questions answered fast, not a study:'],
        list:[
          'The registers people actually reach for — Shakespearean, medieval, Bridgerton-era, professional, modern social slang',
          'Why tone carries the joke more than the content of the insult does',
@@ -939,8 +940,8 @@ var CASES = [
       {tag:'BUILD', head:'The prompt is the feature',
        p:['This is the part that made it work. Each style needed its own prompt design so that a Shakespearean insult actually reads as Shakespearean rather than as modern English with "thou" inserted.','Getting a distinct, consistent voice per register — and keeping the output usable rather than rambling — was the engineering problem, and it was done through prompt design rather than model choice. Assembled in XO AI-Builder, with ChatGPT used during prompt development.']},
 
-      {tag:'OUTCOME', head:'A working product in three months',
-       p:['A shipped hackathon build that took an existing novelty and made it repeatable, by handing the user the one control that actually changes whether the joke works.','It is also the earliest project where I was doing prompt design as design work rather than as a technical afterthought — four years before that became a standard part of the job.']}
+      {tag:'OUTCOME', head:'A working product in three days',
+       p:['A working hackathon build, made in three days, that took an existing novelty and made it repeatable, by handing the user the one control that actually changes whether the joke works.','It is also the earliest project where I was doing prompt design as design work rather than as a technical afterthought — four years before that became a standard part of the job.']}
     ]
   }
 ];
