@@ -659,14 +659,14 @@ var CASES = [
   {
     slug:'dr-paws', t:'Dr. Paws Australia', cat:'E-commerce · Design system',
     tone:['#2A5347','#4E8471','#9DC3B2'],
-    blurb:'A design system and a 20-page storefront for a premium pet supplement brand selling in Australia, Malaysia and beyond.',
-    m:'DESIGN SYSTEM · 20+ PAGES · SHOPIFY',
-    d:'Built the design system, then the storefront on top of it — About Science, a clinical health-concerns hub, article templates, a referral programme and a quiz funnel. When three conflicting greens crept into the build, I put together a contrast-and-conversion case for a single system and got it approved. Packaging and campaigns have their own case study.',
-    g:['Design system','E-commerce','UX','Figma'],
-    meta:{Role:'Product designer, DoqPal', Year:'Nov 2025 — present', Platform:'Figma, Shopify', Scope:'System, 20+ pages, funnel'},
-    lede:'Dr. Paws sells clinically dosed supplements for dogs and cats — direct to consumer in Australia, and through marketplaces in Malaysia. I built the design system, then built most of the storefront on top of it.',
+    blurb:'A design system, a 20-page storefront, and now the v3 redesign I lead for the Australian market.',
+    m:'DESIGN SYSTEM · 20+ PAGES · V3 REDESIGN LEAD',
+    d:'Built the design system, then the storefront on top of it — About Science, a clinical health-concerns hub, article templates, a referral programme and a quiz funnel. When three conflicting greens crept into the build, I put together a contrast-and-conversion case for a single system and got it approved. Now I lead v3: an Australia-first redesign, run research-first with a developer and marketing alongside. Packaging and campaigns have their own case study.',
+    g:['Design leadership','E-commerce','UX research','Design system'],
+    meta:{Role:'Product designer, now v3 design lead · DoqPal', Year:'Nov 2025 — present', Platform:'Figma, Shopify', Scope:'System, 20+ pages, v3 AU redesign'},
+    lede:'Dr. Paws sells clinically dosed supplements for dogs and cats — direct to consumer in Australia, and through marketplaces in Malaysia. I built the design system and most of the storefront on top of it, and I now lead the v3 redesign for Australia.',
     steps:[
-      {tag:'OVERVIEW',head:'One product page that became the whole system',p:['A brief that arrived as one mobile product page and grew into the system behind every page on the site. Over a year it covered tokens and components, twenty-plus page builds, a quiz funnel, four growth programme pages and a B2B trade catalogue.']},
+      {tag:'OVERVIEW',head:'One product page that became the whole system',p:['A brief that arrived as one mobile product page and grew into the system behind every page on the site. Over a year it covered tokens and components, twenty-plus page builds, a quiz funnel, four growth programme pages and a B2B trade catalogue. The first half of this case study covers that work; the second half covers v3, the redesign I now lead.']},
       {tag:'THE PROBLEM',head:'Three greens, none of them decided',p:['The store already existed, and that was the problem. Products, clinical claims and traffic were all in place, but every page had been designed one at a time, so nothing was reusable and nothing quite matched.','The clearest symptom: three different greens were live simultaneously. One on headlines, a second across section backgrounds, a third on every Add to Cart button. Nobody had decided that; it had simply accumulated.']},
       {tag:'RESEARCH',head:'Where the money actually comes from',figs:[{k:'board',c:'Channel and competitor audit'}],list:[
         'Order-source split across channels — roughly 71% Shopee, 24% TikTok Shop, 5% website',
@@ -692,8 +692,27 @@ var CASES = [
         'A multi-file funnel for Gut Glow Pro: quiz, offer page, advertorial',
         'B2B veterinary trade catalogue for Malaysian clinics'
       ]},
-      {tag:'BUILD',head:'Shipped as code, not as a file',p:['Most of this shipped as code I wrote: HTML and CSS pages against the token set, Shopify Liquid for the storefront, and Figma console scripts to generate components programmatically when a whole scheme needed rebuilding.','Localisation was handled properly rather than by find-and-replace — currency, phone formats, marketplace references and an optional ABN field on the agent application form.']},
-      {tag:'OUTCOME',head:'A guide the team builds against',p:['A published brand guide the team now builds against, and a storefront where new pages assemble from existing parts instead of starting over.','The colour and button changes needed defending to the people who had approved the earlier version. Framing each one as a measurable problem — a contrast ratio, a conversion path — is why they held.']}
+      {tag:'BUILD',head:'Prototyped close to the real thing',p:['Pages were prototyped in HTML and CSS against the token set, so reviews happened on something that behaved like the store, and Figma scripts regenerated components when a whole scheme needed rebuilding.','Localisation was handled properly rather than by find-and-replace — currency, phone formats, marketplace references and an optional ABN field on the agent application form.']},
+      {tag:'OUTCOME',head:'A guide the team builds against',p:['A published brand guide the team now builds against, and a storefront where new pages assemble from existing parts instead of starting over.','The colour and button changes needed defending to the people who had approved the earlier version. Framing each one as a measurable problem — a contrast ratio, a conversion path — is why they held.']},
+      {tag:'V3 · KICKOFF',head:'Now leading the redesign',figs:[{k:'img',i:2}],p:['In December 2026 the Australian storefront became mine to lead. I direct and design the v3 redesign; my manager approves, a developer builds, and marketing owns traffic and campaigns.','The redesign has one job: turn Australian dog and cat owners into first-time buyers, then into subscribers. Every page, section and test is judged against that.','I went into the kickoff with a brief, not a mood board: five priority questions first \u2014 the one number we are moving, the scope, where Australian orders ship from, who signs off health claims, and what I can decide alone \u2014 then the rest grouped by goals, audience, platform, offer, proof and ways of working.']},
+      {tag:'V3 · RESEARCH',head:'Two weeks of evidence before a single screen',p:['Before drawing anything, find where buyers drop off and why. Most of it costs nothing:'],list:[
+        'A funnel audit in Shopify and GA4 \u2014 drop-off at every step, mobile against desktop',
+        'Amazon AU data \u2014 what Australians search to find Gut Glow, what they ask before buying, and how the A+ content I designed earlier performs',
+        'Heatmaps and recordings to find what people tap, skip or never scroll to',
+        'A competitor teardown \u2014 buying from two or three Australian brands and screenshotting every step',
+        'Review mining on Pet Circle, Petbarn and Amazon AU for the words owners actually use',
+        'Five usability tests with Australian dog owners, a post-purchase survey, AU keyword research and a mobile speed check'
+      ]},
+      {tag:'V3 · DIRECTION',head:'Designing for how Australians buy',figs:[{k:'img',i:1}],p:['Australian shoppers weigh four things before buying a health product online: free shipping, fast delivery, familiar payment options and proof that it is safe. The v3 direction answers each one on the pages closest to the money.'],list:[
+        'AUD prices with GST included, and the shipping threshold and delivery window visible from the top bar to the cart',
+        'An Afterpay line and a price per day under the pack price, with express checkout in the cart',
+        'Shop-by-concern navigation: itchy skin, tummy, joints, dental, calm',
+        'Subscribe and save with "pause or cancel anytime" in plain words',
+        'Proof where it counts: reviews with pet photos, lab certificates, vet credentials',
+        'The 60-day guarantee beside the button, and a sticky add to cart on mobile'
+      ]},
+      {tag:'V3 · GUARDRAILS',head:'Compliance as a design constraint',p:['Australian rules on animal supplements limit what a product can claim, so copy leans on support rather than treatment, and product names and headlines that read like a cure are being checked.','A new Australian ban on subscription traps, drip pricing and manipulative design starts on 1 July 2027. v3 is designed to meet it from day one: no fake timers or stock counts, no pre-ticked subscriptions, the full price up front, and cancelling as easy as subscribing.']},
+      {tag:'V3 · ROADMAP',head:'Closest to the money first',p:['Week one aligns and measures: kickoff, analytics access, a baseline conversion rate, and the developer\u2019s theme and app audit. Week two listens and decides: reviews, usability tests, a buyer survey and keyword research, ending in a findings deck so the direction is approved once.','Design then starts with the product page, the cart and the mobile menu, followed by the homepage and the quiz. v3 is in progress, built on the system from the first half of this story.']}
     ]
   },
 
@@ -1183,6 +1202,84 @@ function dpLabels(){
   '</div>';
 }
 
+/* ---------------- Dr. Paws v3: workflow + conversion direction ---------------- */
+function dpWorkflow(){
+  var roles = [['Design lead','Directs and designs','#3A826B','#fff'],['Manager','Approves direction','#F5F0E8','#1C150D'],['Developer','Builds on Shopify','#F5F0E8','#1C150D'],['Marketing','Owns traffic and campaigns','#F5F0E8','#1C150D']];
+  var stages = [
+    ['01','Kickoff',['Five priority questions','The one number we move','Scope and sign-offs']],
+    ['02','Week 1 · Align',['Analytics and heatmaps','Baseline conversion rate','Theme and app audit','Buy from AU competitors']],
+    ['03','Week 2 · Listen',['Amazon AU reviews and Q&amp;A','5 usability tests','Buyer survey','AU keyword research']],
+    ['04','Design',['Product page','Cart','Mobile menu','Then home and quiz']],
+    ['05','Build and test',['Developer builds','Test against the target','Measure, then iterate']]
+  ];
+  return '<div style="height:100%;background:#FBF8F2;padding:40px 52px;position:relative">'+
+    '<div style="display:flex;justify-content:space-between;align-items:flex-end;border-bottom:1px solid #E6DCCB;padding-bottom:18px">'+
+      '<div><div class="dp-k" style="margin:0">V3 REDESIGN · AUSTRALIA</div><div class="lora" style="font-size:32px;font-weight:600;color:#1C150D;line-height:1.1;margin-top:6px">Evidence first, then the pages closest to the money</div></div>'+
+      '<span class="dp-logo" style="margin:0"><i></i>Dr. Paws</span></div>'+
+    '<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:22px 0 26px">'+
+      roles.map(function(r){ return '<div style="background:'+r[2]+';color:'+r[3]+';border:1px solid '+(r[2]==='#3A826B'?'#3A826B':'#E2D6C3')+';border-radius:16px;padding:14px 16px"><div style="font-weight:700;font-size:15px">'+r[0]+'</div><div style="font-size:12.5px;opacity:.8;margin-top:2px">'+r[1]+'</div></div>'; }).join('')+
+    '</div>'+
+    '<div style="display:grid;grid-template-columns:repeat(5,1fr);gap:0;position:relative">'+
+      stages.map(function(st,i){
+        var hot = i < 3;
+        return '<div style="position:relative;padding:0 10px">'+
+          (i < 4 ? '<i style="position:absolute;right:-7px;top:22px;width:14px;height:2px;background:#C9B99E;display:block"></i>' : '')+
+          '<div style="display:flex;align-items:center;gap:10px;margin-bottom:12px"><span style="width:44px;height:44px;border-radius:50%;background:'+(hot?'#3A826B':'#E9DFCF')+';color:'+(hot?'#fff':'#6B5A48')+';display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;flex:none">'+st[0]+'</span>'+
+          '<b style="font-size:14.5px;color:#1C150D;line-height:1.2">'+st[1]+'</b></div>'+
+          '<div style="background:#fff;border:1px solid #E6DCCB;border-radius:16px;padding:14px 14px 6px;min-height:270px">'+
+            st[2].map(function(t){ return '<div style="display:flex;gap:8px;font-size:12.5px;color:#3B2A1A;margin-bottom:10px;line-height:1.35"><i style="width:6px;height:6px;border-radius:50%;background:#3A826B;display:block;margin-top:6px;flex:none"></i>'+t+'</div>'; }).join('')+
+          '</div></div>';
+      }).join('')+
+    '</div>'+
+    '<div style="position:absolute;left:52px;right:52px;bottom:30px;display:flex;gap:10px;align-items:center;font-size:12.5px;color:#5A4A3A">'+
+      '<b style="font-size:11px;letter-spacing:.12em;color:#B8481F">GUARDRAILS</b>'+
+      '<span style="padding:6px 12px;border-radius:999px;background:#F3DDD2;color:#8C3A1A">Support claims, not treatment claims</span>'+
+      '<span style="padding:6px 12px;border-radius:999px;background:#F3DDD2;color:#8C3A1A">No subscription traps or fake urgency, ahead of the 1 July 2027 ban</span></div>'+
+  '</div>';
+}
+function dpLevers(){
+  var pdp = '<div style="padding:46px 16px 0;height:100%;position:relative;font-size:12px;color:#3B2A1A">'+
+    '<div style="background:#2A6152;color:#EAF5F0;font-size:9.5px;text-align:center;padding:6px;border-radius:8px;margin-bottom:10px">Free shipping over A$60 · arrives in 3–5 days</div>'+
+    '<div style="height:170px;border-radius:18px;background:radial-gradient(circle at 50% 60%,#F8F1E5,#E6D9C3);display:flex;align-items:center;justify-content:center">'+jar(104,128,'#24544A','#387060','GUT GLOW','Probiotic',14)+'</div>'+
+    '<div class="lora" style="font-size:18px;font-weight:600;color:#1C150D;margin:12px 0 4px;line-height:1.15">Gut Glow Probiotic Soft Chews</div>'+
+    '<div style="color:#C8572A;font-size:11px">★★★★★ <span style="color:#6B5A48">4.9 · photo reviews</span></div>'+
+    '<div style="display:flex;align-items:baseline;gap:8px;margin-top:8px"><b style="font-size:20px;color:#1C150D">A$39.96</b><span style="font-size:11px;color:#3A826B;font-weight:600">About $1.33 a day</span></div>'+
+    '<div style="font-size:10.5px;color:#6B5A48;margin-top:2px">or 4 payments of $9.99 with <b>Afterpay</b></div>'+
+    '<div style="border:1.5px solid #3A826B;background:#EAF4F0;border-radius:12px;padding:9px 10px;margin-top:10px;font-size:11px"><b style="color:#1C150D">Subscribe and save 20%</b><br>Pause or cancel anytime</div>'+
+    '<div style="font-size:10.5px;color:#5A4A3A;margin-top:9px;display:flex;gap:6px;align-items:center"><i style="width:12px;height:12px;border-radius:50%;border:1.5px solid #3A826B;display:block"></i>60-day money-back guarantee</div>'+
+    '<div style="position:absolute;left:0;right:0;bottom:0;background:#fff;border-top:1px solid #E6DCCB;padding:10px 14px 16px;display:flex;align-items:center;gap:10px">'+
+      '<div style="font-size:10.5px;line-height:1.2"><b style="font-size:13px;color:#1C150D">A$39.96</b><br>every 30 days</div><span class="dp-btn" style="height:40px;flex:1;font-size:13px;padding:0 12px">Add to cart</span></div>'+
+  '</div>';
+  var cart = '<div style="padding:46px 16px 0;height:100%;font-size:12px;color:#3B2A1A;position:relative">'+
+    '<div class="lora" style="font-size:20px;font-weight:600;color:#1C150D;margin-bottom:10px">Your cart</div>'+
+    '<div style="background:#EAF4F0;border-radius:12px;padding:10px 12px;font-size:11px"><b style="color:#2A6152">You\u2019re $12 away from free shipping</b><div style="height:6px;border-radius:3px;background:#CFE5DC;margin-top:7px"><i style="display:block;width:80%;height:100%;border-radius:3px;background:#3A826B"></i></div></div>'+
+    '<div style="display:flex;gap:10px;align-items:center;border-bottom:1px solid #EDE3D3;padding:12px 0">'+jar(44,54,'#24544A','#387060','GG','',6)+'<div style="flex:1"><b style="color:#1C150D">Gut Glow chews</b><br><span style="font-size:10.5px;color:#6B5A48">Subscribe · every 30 days</span></div><b>A$39.96</b></div>'+
+    '<div style="border:1px dashed #C9B99E;border-radius:12px;padding:10px;margin-top:12px;display:flex;gap:10px;align-items:center">'+jar(40,48,'#7A4E33','#A06A47','AL','',6)+'<div style="flex:1;font-size:11px"><b style="color:#1C150D">Pairs well for itchy skin</b><br>Allergy support chews</div><span style="font-size:11px;font-weight:700;color:#3A826B">+ Add</span></div>'+
+    '<div style="display:flex;justify-content:space-between;margin-top:14px;font-size:12px"><span>Total, GST included</span><b style="color:#1C150D">A$39.96</b></div>'+
+    '<span class="dp-btn" style="width:100%;height:42px;margin-top:12px;font-size:13px">Checkout</span>'+
+    '<div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:8px">'+['Shop Pay','Apple Pay','PayPal','Afterpay'].map(function(p){return '<span style="height:30px;border-radius:999px;border:1px solid #E2D6C3;display:flex;align-items:center;justify-content:center;font-size:10.5px;font-weight:600;background:#fff">'+p+'</span>';}).join('')+'</div>'+
+  '</div>';
+  function note(n, title, body, side){
+    return '<div style="display:flex;gap:10px;align-items:flex-start;'+(side==='r'?'':'flex-direction:row-reverse;text-align:right')+';margin-bottom:22px">'+
+      '<span style="width:26px;height:26px;border-radius:50%;background:#C8572A;color:#fff;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;flex:none">'+n+'</span>'+
+      '<div><b style="font-size:14px;color:#1C150D">'+title+'</b><div style="font-size:12.5px;color:#6B5A48;line-height:1.45;margin-top:2px">'+body+'</div></div></div>';
+  }
+  return '<div style="height:100%;background:linear-gradient(160deg,#F3ECDF,#E6D9C3);position:relative">'+
+    '<div style="position:absolute;left:44px;top:34px"><div class="dp-k" style="margin:0">V3 DIRECTION · CONVERSION LEVERS</div><div class="lora" style="font-size:26px;font-weight:600;color:#1C150D;margin-top:4px">Designed for how Australians buy</div></div>'+
+    '<div style="position:absolute;left:44px;top:150px;width:250px">'+
+      note(1,'Shipping up front','Threshold and delivery window from the top bar to the cart.','l')+
+      note(2,'Price that feels small','Afterpay instalments and price per day under the price.','l')+
+      note(3,'Subscriptions without traps','Pause or cancel in plain words, next to the offer.','l')+
+    '</div>'+
+    '<div style="position:absolute;left:330px;top:108px;display:flex;gap:40px;transform:scale(.94);transform-origin:top left">'+phone(pdp,'#FBF8F2')+phone(cart,'#FBF8F2')+'</div>'+
+    '<div style="position:absolute;right:44px;top:150px;width:220px">'+
+      note(4,'Guarantee by the button','The 60-day promise sits where the decision happens.','r')+
+      note(5,'Sticky add to cart','Price, plan and button always in reach on mobile.','r')+
+      note(6,'Free-shipping nudge','Progress bar plus one relevant add-on in the cart.','r')+
+    '</div>'+
+  '</div>';
+}
+
 /* ---------------- Dr. Paws: brand & packaging ---------------- */
 function shadowEl(w){ return '<div style="width:'+w+'px;height:16px;margin:-8px auto 0;border-radius:50%;background:radial-gradient(closest-side,rgba(59,42,26,.28),transparent)"></div>'; }
 function dpRenders(){
@@ -1389,6 +1486,8 @@ function shSpec(){
 var MOCKS = {
   'dr-paws':[
     {c:'Gut Glow product page', cls:'dp', f:dpPDP},
+    {c:'v3 direction — conversion levers on the mobile product page and cart', cls:'dp', f:dpLevers},
+    {c:'v3 workflow — roles, two weeks of research, then design', cls:'dp', f:dpWorkflow},
     {c:'Quiz funnel — intro, question, plan', cls:'dp', f:dpQuiz},
     {c:'Referral programme — give $15, get $15', cls:'dp', f:dpReferral}
   ],
@@ -1798,7 +1897,7 @@ document.getElementById('stack').innerHTML = STACK.map(function(col){
 ========================================================= */
 var TL = [
   {w:'NOV 2025 — PRESENT', t:'Product Designer & Frontend Developer · DoqPal',
-   d:'Product design and frontend across several products, including unreleased work under NDA. Shift AI (formerly Horizon HR): task management, time tracking and dashboard for German healthcare teams. Dr. Paws: design system, 20+ page storefront, packaging, 3D renders and campaigns.'},
+   d:'Product design and frontend across several products, including unreleased work under NDA. Shift AI (formerly Horizon HR): task management, time tracking and dashboard for German healthcare teams. Dr. Paws: design system, 20+ page storefront, packaging, 3D renders and campaigns, and now leading the v3 redesign for Australia.'},
   {w:'SEPT 2020 — NOV 2025', t:'UI/UX Designer · XtendOps',
    d:'Led the six-week redesign of XO AI Builder, turning a JSON-based SmartAgent console into a drag-and-drop builder non-technical users can use. Also XConnect, the Job Application Portal, XLearner, the TA Portal and the XO Operating System: needfinding across global departments, new information architecture, and implementation alongside frontend and full-stack developers.'},
   {w:'MAR 2016 — OCT 2019', t:'Web Designer & Developer · Law firm sites',
